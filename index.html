@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Budget Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Budget Planner</h1>
+    
+    <div class="input-section">
+      <input type="text" id="category" placeholder="Category (Food, Travel)">
+      <input type="number" id="amount" placeholder="Amount">
+      <button onclick="addExpense()">Add Expense</button>
+    </div>
+    
+    <div class="summary">
+      <h2>Summary</h2>
+      <p>Total Income: <span id="income">0</span></p>
+      <p>Total Expenses: <span id="expenses">0</span></p>
+      <p>Balance: <span id="balance">0</span></p>
+    </div>
+    
+    <div class="insights">
+      <h2>Spending Insights</h2>
+      <ul id="insightList"></ul>
+    </div>
+    
+    <div class="history">
+      <h2>Expense History</h2>
+      <ul id="expenseList"></ul>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
